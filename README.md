@@ -376,6 +376,7 @@
 
 | Library | Description |
 |:--|:--|
+| **[AquaScope](https://github.com/Rekin226/aquascope)** | Fetches river discharge and water data from 39 data sources into one schema, with flood frequency analysis, monthly river status and exports to HEC-RAS, HEC-HMS, SWMM and MODFLOW 6. |
 | **[BoM Water](https://github.com/csiro-hydroinformatics/pybomwater)** | This package has been developed to access to the BoM Water Data Sensor Observation Service (SOS). With a goal to easily and efficiently integrate data into scientific workflows. |
 | **[CAMELS-AUS](https://github.com/csiro-hydroinformatics/camels-aus-py)** | Python package to easily load and use the CAMELS-AUS dataset. |
 | **[Eco-Data Manage Toolkit](https://github.com/cayolopesbc/eco-data-toolkit)** | It is a Python toolkit to facilitate data management for hydrology/limnology applications. |
