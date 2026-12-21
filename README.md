@@ -17,7 +17,7 @@
 
 <!-- AUTO:stats:START -->
 <p align="center">
-  <img src="https://img.shields.io/badge/libraries-257-0B2545?style=flat-square" alt="257 libraries">
+  <img src="https://img.shields.io/badge/libraries-258-0B2545?style=flat-square" alt="258 libraries">
   <img src="https://img.shields.io/badge/domains-8-12A39A?style=flat-square" alt="8 domains">
   <img src="https://img.shields.io/badge/made%20with-Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Made with Python">
   <a href="https://github.com/javedali99/python-resources-for-earth-sciences/commits"><img src="https://img.shields.io/github/last-commit/javedali99/python-resources-for-earth-sciences?style=flat-square&color=5B6B82" alt="Last commit"></a>
@@ -41,7 +41,7 @@
 **Python Resources for Earth Sciences** is a curated directory of open-source Python libraries for observing, modelling and understanding the Earth. It gathers tools for water, weather, climate, rocks, oceans, earthquakes and maps in one place, so you spend less time searching for the right package and more time doing science.
 
 <p align="center">
-  <img src="assets/about-stats.svg?v=0183f89d" alt="Collection summary: libraries, domains, Hydrology subfields and alphabetical order" width="100%">
+  <img src="assets/about-stats.svg?v=fefdbf87" alt="Collection summary: libraries, domains, Hydrology subfields and alphabetical order" width="100%">
 </p>
 
 <table>
@@ -98,7 +98,7 @@
     <td align="center" width="169" valign="top">
       <a href="#hydrology"><img src="assets/icons/hydrology.svg?v=56d5acb7" width="56" height="56" alt="Hydrology icon"></a><br>
       <a href="#hydrology"><b>Hydrology</b></a><br>
-      <img src="https://img.shields.io/badge/-91%20libraries-1F6FB5?style=flat-square" alt="91 libraries">
+      <img src="https://img.shields.io/badge/-92%20libraries-1F6FB5?style=flat-square" alt="92 libraries">
     </td>
     <td align="center" width="198" valign="top">
       <a href="#meteorology"><img src="assets/icons/meteorology.svg?v=ed956c82" width="56" height="56" alt="Meteorology icon"></a><br>
@@ -128,8 +128,8 @@
 - [Earth System Science](#earth-system-science) <sub>1 library</sub>
 - [Geology](#geology) <sub>57 libraries</sub>
 - [Geospatial Analysis and Mapping](#geospatial-analysis-and-mapping) <sub>48 libraries</sub>
-- [Hydrology](#hydrology) <sub>91 libraries</sub>
-  - [Data Collection](#data-collection) <sub>11 libraries</sub>
+- [Hydrology](#hydrology) <sub>92 libraries</sub>
+  - [Data Collection](#data-collection) <sub>12 libraries</sub>
   - [Groundwater Modelling](#groundwater-modelling) <sub>13 libraries</sub>
   - [Hydrological Modelling](#hydrological-modelling) <sub>27 libraries</sub>
   - [Miscellaneous](#miscellaneous) <sub>18 libraries</sub>
@@ -149,7 +149,7 @@
 ## <img src="assets/icons/at-a-glance.svg?v=15efbc8c" width="30" height="30" align="top"> The Collection at a Glance
 
 <p align="center">
-  <img src="assets/collection-map.svg?v=85f44b99" alt="Map of the collection: each domain with its icon, number of libraries and share, plus Hydrology subfields" width="100%">
+  <img src="assets/collection-map.svg?v=a845e759" alt="Map of the collection: each domain with its icon, number of libraries and share, plus Hydrology subfields" width="100%">
 </p>
 
 <br>
@@ -359,7 +359,7 @@
 ## <img src="assets/icons/hydrology.svg?v=56d5acb7" width="30" height="30" align="top"> Hydrology
 
 <!-- AUTO:count:hydrology:START -->
-<img src="https://img.shields.io/badge/-91%20libraries-1F6FB5?style=flat-square" alt="91 libraries">
+<img src="https://img.shields.io/badge/-92%20libraries-1F6FB5?style=flat-square" alt="92 libraries">
 <!-- AUTO:count:hydrology:END -->
 
 > Data access, catchment and groundwater models, time series tools and uncertainty analysis.
@@ -371,7 +371,7 @@
 ### <img src="assets/icons/data-collection.svg?v=e4808198" width="24" height="24" align="top"> Data Collection
 
 <!-- AUTO:count:data-collection:START -->
-<img src="https://img.shields.io/badge/-11%20libraries-1F6FB5?style=flat-square" alt="11 libraries">
+<img src="https://img.shields.io/badge/-12%20libraries-1F6FB5?style=flat-square" alt="12 libraries">
 <!-- AUTO:count:data-collection:END -->
 
 | Library | Description |
