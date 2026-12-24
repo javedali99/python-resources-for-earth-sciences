@@ -533,6 +533,7 @@
 | **[NeuralForecast](https://github.com/Nixtla/neuralforecast)** | NeuralForecast is a Python library for time series forecasting with deep learning models. It includes benchmark datasets, data-loading utilities, evaluation functions, statistical tests, univariate model benchmarks and SOTA models implemented in PyTorch and PyTorchLightning. |
 | **[Pastas](https://github.com/pastas/pastas)** | Analysis of hydrological time series using time series models. |
 | **[scikit-hts](https://scikit-hts.readthedocs.io/en/latest/readme.html#overview)** | Python implementation of general hierarchical time series modeling. |
+| **[River Atlas](https://github.com/ThamaraiselvanS2005/river-atlas)** | Compare water quality readings at two stations by shared month or exact sampling date to see how uneven sampling affects the mean difference. |
 
 <p align="right"><a href="#top"><sub>Back to top ↑</sub></a></p>
 
